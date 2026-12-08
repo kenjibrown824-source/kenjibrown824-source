@@ -3,7 +3,7 @@
 
 👨‍💻 About Me
 
-I'm a passionate software developer with 5+ years of experience building modern web applications, APIs, and cloud-based solutions.
+I'm a passionate software developer with 2+ years of experience building modern web applications, APIs, and cloud-based solutions.
 - 🔭 Currently working on scalable web applications.
 - 🌱 Learning AWS, Kubernetes, and system design.
 - 💼 Experienced in frontend and backend development.
@@ -32,13 +32,13 @@ Linux
 
 Senior Full-Stack Developer
 
-2023 – Present
-- Developed scalable web applications.
+2024 – Present
+- Developed scalable web applications and AR applications.
 - Designed REST APIs and database architecture.
 - Deployed applications using AWS.
 Software Developer
 
-2020 – 2023
+2025
 - Built responsive websites.
 - Worked with React and Node.js.
 - Collaborated with international teams.
@@ -60,7 +60,7 @@ Projects
 📫 Connect With Me
 - LinkedIn: Your LinkedIn URL
 - Portfolio: Your Website
-- Email: your.email@example.com
+- Email: kenji.brown824@gmail.com
 Illustrative profile: replace all details and statistics with real information.
 <!--
 **kenjibrown824-source/kenjibrown824-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
